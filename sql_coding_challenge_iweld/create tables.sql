@@ -37,4 +37,3 @@ intermediate_region varchar
 )
 ;
 
-create table country_currency_map
